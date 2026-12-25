@@ -1,4 +1,4 @@
-# Howdy, Kaku here
+## Howdy, Kaku here
 
 I study systems in an effort to manage the environmental impact of human activity while maximizing economic and social benefit. This takes understanding the synergy between supply chains, how data uncertainty introduces risk in decision-making, and the interactions between phenomena that occur at multiple scales. General and efficient representations are needed because they allow us to model myriad configs and states of the system. These I make available to you, to satisfy your curiosity regarding systems: 
 
